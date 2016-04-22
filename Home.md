@@ -11,4 +11,4 @@ To use the project download the source, ensure [Python](https://www.python.org/d
 
 ### Contributions
 
-As the project is currently under development we are accepting contributions to the source on github via push requests.
+As the project is currently under development we are accepting contributions to the source on github via pull/push requests.
